@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arapoangas Solidária | Impacto</title>
+    <style>
+        :root {
+            --verde-principal: #2E8B57;
+            --verde-escuro: #206944;
+            --branco: #ffffff;
+            --cinza: #f5f5f5;
+            --preto: #222;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background-color: var(--cinza);
+            color: var(--preto);
+            line-height: 1.6;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--verde-principal);
+            color: var(--branco);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            z-index: 100;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+        }
+
+        header img {
+            height: 60px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--branco);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #b2f5c0;
+        }
+
+        section {
+            padding: 100px 10%;
+            background: var(--branco);
+        }
+
+        section:nth-child(even) {
+            background: var(--cinza);
+        }
+
+        h2 {
+            color: var(--verde-principal);
+            margin-bottom: 15px;
+            font-size: 2rem;
+        }
+
+        h3 {
+            color: var(--verde-escuro);
+            margin-top: 20px;
+        }
+
+        .impacto-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .impacto-container img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            background: var(--verde-principal);
+            color: var(--branco);
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: var(--verde-escuro);
+        }
+
+        .depoimento {
+            background: var(--cinza);
+            padding: 20px;
+            border-left: 5px solid var(--verde-principal);
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: var(--verde-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 900px) {
+            .impacto-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <img src="logo.png" alt="Logo Arapoangas Solidária">
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="pix.html">Doe Agora</a></li>
+            <li><a href="impacto.html">Impacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <div class="impacto-container">
+        <div>
+            <h2>Impacto Social Real</h2>
+            <p>A Arapoangas Solidária nasceu do desejo de mudar realidades. Desde 2019, atuamos com foco em pessoas em vulnerabilidade social na comunidade de Arapoangas - DF, promovendo inclusão, dignidade e oportunidades.</p>
+            <p>Com o apoio de voluntários e doadores, conseguimos transformar pequenas ações em grandes resultados. Cada cesta básica, cada aula ministrada e cada atendimento prestado refletem o poder da solidariedade coletiva.</p>
+            <a href="cadastro.html" class="btn">Quero Ser Voluntário</a>
+        <div>
+        <img src="acoes.png" alt="Ações da ONG">
+    </div>
+</section>
+
+<section>
+    <h2>Transformando Vidas Todos os Dias</h2>
+    <div class="impacto-container">
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=60" alt="Crianças estudando">
+        <div>
+            <p>Mais de <strong>500 famílias</strong> já foram beneficiadas pelos nossos programas. Nossos projetos garantem alimentação, educação e saúde para quem mais precisa. Cada iniciativa é construída com base no diálogo e na escuta ativa das necessidades da comunidade.</p>
+            <p>O impacto é medido não apenas em números, mas em sorrisos, histórias e sonhos que voltam a florescer. E tudo isso só é possível com a ajuda de pessoas como você.</p>
+            <a href="pix.html" class="btn">Doe Agora</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Depoimentos Reais</h2>
+
+    <div class="depoimento">
+        <p>“Graças à ONG, hoje tenho o que comer na mesa e pude colocar meus filhos na escola. Eles ajudaram a reconstruir nossa esperança.”</p>
+        <p><strong>— Maria das Graças, mãe de 3 filhos</strong></p>
+    </div>
+
+    <div class="depoimento">
+        <p>“Participo como voluntário desde 2021 e posso afirmar que cada ação é feita com amor e seriedade. Ver o sorriso das famílias é a maior recompensa.”</p>
+        <p><strong>— João Henrique, voluntário</strong></p>
+    </div>
+
+    <div class="depoimento">
+        <p>“Eu doei uma pequena quantia, mas ver o resultado me fez perceber que cada ajuda conta. Hoje sou doador recorrente!”</p>
+        <p><strong>— Ana Carolina, doadora</strong></p>
+    </div>
+</section>
+
+<section>
+    <h2>Resultados Alcançados</h2>
+    <ul>
+        <li>🍞 12 toneladas de alimentos doados</li>
+        <li>👩‍🏫 80 crianças matriculadas em aulas de reforço</li>
+        <li>🏥 1.200 pessoas atendidas em ações de saúde</li>
+        <li>💼 40 moradores inseridos no mercado de trabalho</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Arapoangas Solidária | Desenvolvido por Vitor Martins Santos</p>
+</footer>
+</body>
+</html>

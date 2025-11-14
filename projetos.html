@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arapoangas Solidária | Projetos</title>
+    <style>
+        :root {
+            --verde-principal: #2E8B57;
+            --verde-escuro: #206944;
+            --branco: #ffffff;
+            --cinza: #f5f5f5;
+            --preto: #222;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Segoe UI", sans-serif; background-color: var(--cinza); color: var(--preto); line-height: 1.6; }
+        header { position: fixed; top: 0; width: 100%; background: var(--verde-principal); color: var(--branco); display: flex; justify-content: space-between; align-items: center; padding: 15px 50px; z-index: 100; box-shadow: 0px 4px 6px rgba(0,0,0,0.2); }
+        header img { height: 60px; }
+        nav ul { list-style: none; display: flex; gap: 25px; }
+        nav a { color: var(--branco); font-weight: bold; text-decoration: none; }
+        nav a:hover { color: #b2f5c0; }
+        section { padding: 100px 10%; background: var(--branco); }
+        section:nth-child(even) { background: var(--cinza); }
+        h2 { color: var(--verde-principal); margin-bottom: 15px; font-size: 2rem; }
+        .projeto { margin-bottom: 40px; }
+        .projeto h3 { color: var(--verde-escuro); margin-bottom: 10px; }
+        .btn { background: var(--verde-principal); color: var(--branco); padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+        .btn:hover { background: var(--verde-escuro); }
+        footer { background: var(--verde-escuro); color: var(--branco); text-align: center; padding: 25px; }
+        @media(max-width:768px){ header{flex-direction:column;gap:10px;} nav ul{flex-wrap:wrap;justify-content:center;} }
+    </style>
+</head>
+<body>
+<header>
+    <img src="logo.png" alt="Logo">
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="pix.html">Doe Agora</a></li>
+            <li><a href="impacto.html">Impacto</a></li>
+    
+        </ul>
+    </nav>
+</header>
+<section>
+    <h2>Projetos em Ação</h2>
+    <p>Nossos projetos são pensados para gerar impacto real e duradouro. Trabalhamos com base na escuta ativa das famílias, priorizando as necessidades da comunidade de Arapoangas e regiões vizinhas. Cada iniciativa tem como propósito levar dignidade, educação, saúde e oportunidades.</p>
+</section>
+
+<section>
+    <div class="projeto">
+        <h3>🌾 Projeto Mesa Cheia</h3>
+        </div>
+        <img src="mesacheia.png" alt="Ações da ONG">
+    <div>
+        <p>O <strong>Mesa Cheia</strong> garante a segurança alimentar de famílias em vulnerabilidade. A cada mês, arrecadamos e distribuímos cestas básicas, kits de higiene e alimentos perecíveis. Desde 2019, mais de <strong>12 toneladas</strong> de alimentos foram doadas.</p>
+        <p>Com esse projeto, combatemos a fome e devolvemos dignidade a famílias que vivem situações de extrema pobreza.</p>
+    </div>
+
+    <div class="projeto">
+        <h3>📚 Projeto Educação que Transforma</h3>
+        </div>
+        <img src="educação.png" alt="Ações da ONG">
+    <div>
+        <p>Educação é a base para um futuro melhor. Esse projeto oferece reforço escolar gratuito para crianças e adolescentes, além de cursos de alfabetização para adultos. Professores voluntários ajudam nossos alunos a sonhar e conquistar novas oportunidades.</p>
+        <p>Atualmente, mais de 80 alunos participam das aulas semanais no centro comunitário da ONG.</p>
+    </div>
+
+    <div class="projeto">
+        <h3>💼 Projeto Mãos ao Trabalho</h3>
+        <div>
+        <img src="maosaotrabalho.png" alt="Ações da ONG">
+    </div>
+        <p>Voltado para a capacitação e geração de renda, o projeto oferece oficinas de costura, elétrica, jardinagem e culinária. Cada curso é ministrado por profissionais voluntários e visa preparar os participantes para o mercado de trabalho.</p>
+        <p>Em parceria com empresas locais, o projeto já inseriu dezenas de moradores em empregos formais.</p>
+    </div>
+
+    <div class="projeto">
+        <h3>❤️ Projeto Saúde em Movimento</h3>
+        <div>
+        <img src="saude.png" alt="Ações da ONG">
+    </div>
+        <p>Leva atendimento médico, odontológico e psicológico gratuito às famílias da comunidade. Em cada mutirão, realizamos atendimentos e orientações sobre prevenção e qualidade de vida.</p>
+        <p>Mais de 1.200 pessoas já foram beneficiadas diretamente desde o início do projeto.</p>
+    </div>
+
+    <a href="cadastro.html" class="btn">Quero Ser Voluntário</a>
+</section>
+
+<section>
+    <h2>Como Você Pode Ajudar</h2>
+    <p>Existem várias formas de participar da Arapoangas Solidária:</p>
+    <ul>
+        <li>💰 <strong>Doando</strong> — contribua com qualquer valor e ajude-nos a manter nossas ações.</li>
+        <li>⏰ <strong>Sendo voluntário</strong> — participe das campanhas e mutirões.</li>
+        <li>📦 <strong>Doando alimentos e roupas</strong> — entre em contato para saber os pontos de coleta.</li>
+    </ul>
+    <p>Juntos, podemos transformar o presente e construir um futuro melhor.</p>
+</section>
+
+<footer>
+    <p>© 2025 Arapoangas Solidária | Todos os direitos reservados</p>
+</footer>
+</body>
+</html>
